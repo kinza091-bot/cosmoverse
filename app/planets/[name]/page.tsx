@@ -50,7 +50,7 @@ export default async function PlanetDetail({ params }: { params: Promise<{ name:
         <div style={{ background: p.color, color: "#000", padding: "16px 20px", borderRadius: 16, marginTop: 20, fontWeight: 600 }}>💡 Did You Know? {p.fact}</div>
 
         <div style={{ display: "flex", gap: 12, justifyContent: "center", marginTop: 24 }}>
-          <Link href="/planets"><button style={{ padding: "12px 20px", borderRadius: 30, border: "none", background: "white", fontWeight: 700, cursor: "pointer" }}>All Planets →</button></Link>
+          <Link href="/planets"><button style={{ padding: "12px 20px", borderRadius: 30, border: "none", background: "black", fontWeight: 700, cursor: "pointer" }}>All Planets →</button></Link>
           <Link href="/quiz"><button style={{ padding: "12px 20px", borderRadius: 30, border: "1px solid rgba(255,255,255,0.3)", background: "transparent", color: "white", fontWeight: 600, cursor: "pointer" }}>Play Quiz</button></Link>
         </div>
       </div>
