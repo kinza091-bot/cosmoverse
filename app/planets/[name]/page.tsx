@@ -11,6 +11,18 @@ const data: any = {
   uranus: { name: "Uranus", color: "#67e8f9", img: "https://upload.wikimedia.org/wikipedia/commons/3/3d/Uranus2.jpg", tag: "Ice Giant - Rolls on its Side!", desc: "Uranus is tilted 98 degrees, so it rolls around the Sun on its side! It is made of icy methane which makes it blue-green.", dist: "2.9 Billion km", temp: "-195°C", size: "50,724 km", moons: "28 Moons", fact: "Uranus was the first planet found by a telescope!" },
   neptune: { name: "Neptune", color: "#3b82f6", img: "https://upload.wikimedia.org/wikipedia/commons/5/56/Neptune_Full.jpg", tag: "Coldest & Farthest Planet!", desc: "Neptune is the farthest planet from the Sun. It has the fastest winds in the solar system - up to 2,100 km/h!", dist: "4.5 Billion km", temp: "-200°C", size: "49,244 km", moons: "16 Moons", fact: "Neptune was found by maths before anyone saw it in a telescope!" },
 };
+export async function generateStaticParams() {
+  return [
+    { name: "mercury" },
+    { name: "venus" },
+    { name: "earth" },
+    { name: "mars" },
+    { name: "jupiter" },
+    { name: "saturn" },
+    { name: "uranus" },
+    { name: "neptune" },
+  ];
+}
 
 export default async function PlanetDetail({ params }: { params: Promise<{ name: string }> }) {
   const { name } = await params;
